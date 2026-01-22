@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sruput Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar" id="navbar">
+    <div class="container nav-wrapper">
+        <div class="logo">
+            <h2>Sruput Coffee</h2>
+        </div>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#produk" class="nav-link">Produk</a></li>
+            <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">Nikmati Kopi Terbaik</h1>
+        <p class="hero-subtitle">Rasa autentik kopi nusantara</p>
+        <button class="btn-cta" id="btnCta">Pesan Sekarang</button>
+    </div>
+</section>
+
+<!-- Produk -->
+<section class="produk" id="produk">
+    <div class="container">
+        <h2 class="section-title">Menu Kami</h2>
+        <p class="section-subtitle">Pilihan kopi favorit pelanggan</p>
+        <div class="produk-grid" id="produkGrid"></div>
+    </div>
+</section>
+
+<!-- Tentang -->
+<section class="tentang" id="tentang">
+    <div class="container">
+        <h2 class="section-title">Tentang Sruput Coffee</h2>
+        <p class="section-subtitle">Kopi lokal, rasa global</p>
+
+        <div class="tentang-wrapper">
+            <div class="tentang-logo">
+                <img src="logo.jpeg" alt="Logo Sruput Coffee">
+            </div>
+
+            <div class="tentang-content">
+                <p>
+                    Sruput Coffee menghadirkan kopi berkualitas dari biji pilihan nusantara.
+                    Diracik dengan penuh cinta untuk menemani setiap momen kamu ☕
+                </p>
+
+                <h3 class="ikuti-title">Ikuti Kami</h3>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/sruputcoffee11?igsh=NWFzdWJwMHViZ2o0"
+                       target="_blank" class="social-btn instagram">Instagram</a>
+
+                    <a href="https://www.tiktok.com/@sruput_coffe?_r=1&_t=ZS-93HxWbRA7Ri"
+                       target="_blank" class="social-btn tiktok">TikTok</a>
+
+                    <a href="https://wa.me/6285643834176"
+                       target="_blank" class="social-btn whatsapp">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Cart Floating -->
+<div class="cart-float" id="cartFloat">
+    <div class="cart-icon">
+        🛒
+        <div class="cart-badge" id="cartBadge">0</div>
+    </div>
+</div>
+
+<!-- Cart Modal -->
+<div class="cart-modal" id="cartModal">
+    <div class="cart-header">
+        <h3>Keranjang</h3>
+        <button id="closeCart">✖</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+        <p>Total: <strong id="cartTotal">Rp 0</strong></p>
+        <button class="btn-checkout" id="btnCheckout">Checkout via WhatsApp</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
